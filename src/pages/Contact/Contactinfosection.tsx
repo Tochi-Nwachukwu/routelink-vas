@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { FaPhoneAlt, FaEnvelope, FaInstagram, FaMapMarkerAlt } from "react-icons/fa";
+import { FaEnvelope, FaInstagram, FaMapMarkerAlt } from "react-icons/fa";
 
 // Update with actual background image path
 import ContactBgImage from "@/assets/contact-us.jpg"; 
@@ -18,12 +18,6 @@ interface ContactInfoSectionProps {
 }
 
 const defaultContactInfo: ContactInfo[] = [
-  {
-    icon: <FaPhoneAlt className="w-4 h-4" />,
-    label: "Phone Number:",
-    value: "+234 803 639 0777",
-    link: "tel:+2341234567890",
-  },
   {
     icon: <FaEnvelope className="w-4 h-4" />,
     label: "Email Address:",
@@ -77,7 +71,7 @@ const ContactInfoSection: React.FC<ContactInfoSectionProps> = ({
         </h2>
 
         {/* Info Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {contactInfo.map((info, index) => (
             <div
               key={index}

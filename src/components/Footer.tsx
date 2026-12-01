@@ -136,8 +136,6 @@ const Footer: React.FC = () => {
                 Victoria Island, Lagos.
               </div>
               <div className="space-y-2">
-                <p>Contact: <a href="tel:+2348036390777" className="hover:text-white transition-colors duration-300">+234 803 639 0777</a></p>
-                <p>WhatsApp: <a href="https://wa.me/2348036390777" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors duration-300">+234 803 639 0777</a></p>
                 <p>Email: <a href="mailto:busdev@routelinksys.com" className="hover:text-white transition-colors duration-300">busdev@routelinksys.com</a></p>
               </div>
             </address>
